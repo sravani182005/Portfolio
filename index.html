@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Theju Reddy | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+header {
+    text-align: center;
+    padding: 40px;
+    background: #1e293b;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 10px;
+    color: #94a3b8;
+}
+
+nav {
+    text-align: center;
+    background: #020617;
+    padding: 10px;
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+}
+
+section {
+    padding: 40px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.skills span {
+    display: inline-block;
+    background: #38bdf8;
+    color: black;
+    padding: 5px 10px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #38bdf8;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>PODILI SRAVANI</h1>
+    <p>Full Stack Developer | Data Analytics Enthusiast</p>
+    <button onclick="toggleDarkMode()">Toggle Theme</button>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+    Software Engineer with strong programming skills in Java and Python, and a solid understanding of 
+    Object-Oriented Programming (OOP), Data Structures, and SQL. Experienced in writing clean and 
+    efficient code, collaborating in team-based environments, and applying problem-solving skills to 
+    technical challenges. Motivated to contribute to software development projects and continuously 
+    enhance technical expertise. 
+    </p>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Local Farmers Market App</h3>
+        <p>Helpul for the Farmers to sell their products directly to the customers.</p>
+    </div>
+
+    <div class="card">
+        <h3>Student Education Portal</h3>
+        <p>Useful for the school students to understand the syllabus.</p>
+    </div>
+
+    
+
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>SQL</span>
+        <span>Excel</span>
+        <span>Python</span>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: srvanipodili@gmail.com</p>
+    <p>GitHub: https://github.com/sravani182005</p>
+</section>
+
+<footer>
+    <p>© 2026 Sravani</p>
+</footer>
+
+<script>
+function toggleDarkMode() {
+    document.body.classList.toggle("light");
+    
+    if (document.body.classList.contains("light")) {
+        document.body.style.background = "#f4f4f4";
+        document.body.style.color = "black";
+    } else {
+        document.body.style.background = "#0f172a";
+        document.body.style.color = "white";
+    }
+}
+</script>
+
+</body>
+</html>
