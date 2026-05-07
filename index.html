@@ -1,175 +1,352 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Theju Reddy | Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
+  <link rel="stylesheet" href="style.css">
 
-body {
-    background: #0f172a;
-    color: white;
-    scroll-behavior: smooth;
-}
-
-header {
-    text-align: center;
-    padding: 40px;
-    background: #1e293b;
-}
-
-header h1 {
-    font-size: 2.5rem;
-}
-
-header p {
-    margin-top: 10px;
-    color: #94a3b8;
-}
-
-nav {
-    text-align: center;
-    background: #020617;
-    padding: 10px;
-}
-
-nav a {
-    margin: 0 15px;
-    color: white;
-    text-decoration: none;
-}
-
-section {
-    padding: 40px;
-}
-
-h2 {
-    margin-bottom: 20px;
-    color: #38bdf8;
-}
-
-.card {
-    background: #1e293b;
-    padding: 20px;
-    margin: 10px 0;
-    border-radius: 10px;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: scale(1.05);
-}
-
-.skills span {
-    display: inline-block;
-    background: #38bdf8;
-    color: black;
-    padding: 5px 10px;
-    margin: 5px;
-    border-radius: 5px;
-}
-
-button {
-    padding: 10px 20px;
-    background: #38bdf8;
-    border: none;
-    cursor: pointer;
-    margin-top: 10px;
-}
-
-footer {
-    text-align: center;
-    padding: 20px;
-    background: #020617;
-}
-</style>
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
 
-<header>
-    <h1>PODILI SRAVANI</h1>
-    <p>Full Stack Developer | Data Analytics Enthusiast</p>
-    <button onclick="toggleDarkMode()">Toggle Theme</button>
-</header>
+  <!-- Navbar -->
+  <header>
 
-<nav>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-</nav>
+    <nav>
 
-<section id="about">
-    <h2>About Me</h2>
-    <p>
-    Software Engineer with strong programming skills in Java and Python, and a solid understanding of 
-    Object-Oriented Programming (OOP), Data Structures, and SQL. Experienced in writing clean and 
-    efficient code, collaborating in team-based environments, and applying problem-solving skills to 
-    technical challenges. Motivated to contribute to software development projects and continuously 
-    enhance technical expertise. 
-    </p>
-</section>
+      <h2 class="logo">Portfolio</h2>
 
-<section id="projects">
-    <h2>Projects</h2>
+      <ul>
+
+        <li><a href="#home">Home</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#languages">Languages</a></li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- Home Section -->
+
+  <section id="home" class="section">
+
+    <!-- Profile -->
+
+    <div class="profile-container">
+
+      <img src="C:\Users\varam\Downloads\pic.jpg"
+      alt="Profile Photo"
+      class="profile-photo">
+
+      <h2 class="name">PODILI SRAVANI</h2>
+
+      <p class="role">
+        B.Tech Student | Full Stack Developer
+      </p>
+
+    </div>
+
+    <h1>Professional Summary</h1>
 
     <div class="card">
+
+      <p>
+       Software Engineer with strong programming skills in Java and Python, and a solid understanding of Object-Oriented Programming (OOP), Data 
+Structures, and SQL. Experienced in writing clean and efficient code, collaborating in team-based environments, and applying problem-solving 
+skills to technical challenges. Motivated to contribute to software development projects and continuously enhance technical expertise. 
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+
+  <section id="contact" class="section">
+
+    <h1>Contact Information</h1>
+
+    <div class="grid">
+
+      <div class="card">
+
+        <i class="fa-solid fa-phone icon"></i>
+
+        <h3>Phone</h3>
+
+        <p>+91 9392291023</p>
+
+      </div>
+
+      <div class="card">
+
+        <i class="fa-solid fa-envelope icon"></i>
+
+        <h3>Email</h3>
+
+        <p>srvanipodili@gmail.com</p>
+
+      </div>
+
+      <div class="card">
+
+        <i class="fa-solid fa-location-dot icon"></i>
+
+        <h3>Location</h3>
+
+        <p>Tirupati, India</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Education -->
+
+  <section id="education" class="section">
+
+    <h1>Education</h1>
+
+    <div class="grid">
+
+      <div class="card">
+
+        <h3>MSR Junior College</h3>
+
+        <p>2021 - 2023</p>
+
+        <p>MPC</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Mohan Babu University</h3>
+
+        <p>2023 - 2027</p>
+
+        <p>B.Tech</p>
+
+        <p>CGPA : 8.91</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Skills -->
+
+  <section id="skills" class="section">
+
+    <h1>Skills & Tools</h1>
+
+    <div class="grid">
+
+      <div class="card">
+
+        <h3>Technical Skills</h3>
+
+        <div class="tags">
+
+          <span>Java</span>
+          <span>MySQL</span>
+          <span>JavaScript</span>
+          <span>HTML</span>
+          <span>CSS</span>
+          
+
+        </div>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Tools</h3>
+
+        <div class="tags">
+
+          <span>VS Code</span>
+          
+          <span>GitHub</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Projects -->
+
+  <section id="projects" class="section">
+
+    <h1>Projects</h1>
+
+    <div class="grid">
+
+      <div class="card">
+
         <h3>Local Farmers Market App</h3>
-        <p>Helpul for the Farmers to sell their products directly to the customers.</p>
-    </div>
 
-    <div class="card">
+        <p>
+          A responsive web app connecting
+          local farmers with customers.
+        </p>
+
+      </div>
+
+      <div class="card">
+
         <h3>Student Education Portal</h3>
-        <p>Useful for the school students to understand the syllabus.</p>
+
+        <p>
+          A portal for managing student
+          resources and course materials.
+        </p>
+
+      </div>
+
     </div>
 
-    
+  </section>
 
-</section>
+  <!-- Certifications -->
 
-<section id="skills">
-    <h2>Skills</h2>
-    <div class="skills">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>SQL</span>
-        <span>Excel</span>
-        <span>Python</span>
+  <section id="certifications" class="section">
+
+    <h1>Certifications</h1>
+
+    <div class="grid">
+
+      <div class="card">
+
+        <h3>ServiceNow Virtual Internship</h3>
+
+        <p>
+          Completed internship on ServiceNow
+          platform and workflow automation.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Java Script Certificate</h3>
+
+        <p>
+          Learned Java Script on cisco.
+        
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Data Science Certificate</h3>
+
+        <p>
+          Completed Data Science on infosys springboard.
+          
+        </p>
+
+      </div>
+
     </div>
-</section>
 
-<section id="contact">
-    <h2>Contact</h2>
-    <p>Email: srvanipodili@gmail.com</p>
-    <p>GitHub: https://github.com/sravani182005</p>
-</section>
+  </section>
 
-<footer>
-    <p>© 2026 Sravani</p>
-</footer>
+  <!-- Achievements -->
 
-<script>
-function toggleDarkMode() {
-    document.body.classList.toggle("light");
-    
-    if (document.body.classList.contains("light")) {
-        document.body.style.background = "#f4f4f4";
-        document.body.style.color = "black";
-    } else {
-        document.body.style.background = "#0f172a";
-        document.body.style.color = "white";
-    }
-}
-</script>
+  <section id="achievements" class="section">
+
+    <h1>Achievements</h1>
+
+    <div class="grid">
+
+      <div class="card">
+
+        <h3>ISTE Coordinator</h3>
+
+        <p>
+          Indian Society for Technical Education coordinator.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Project Development</h3>
+
+        <p>
+          Successfully developed responsive
+          web projects.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Problem Solving</h3>
+
+        <p>
+          Practicing coding and problem-solving
+          through development projects.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Languages -->
+
+  <section id="languages" class="section">
+
+    <h1>Languages</h1>
+
+    <div class="grid">
+
+      <div class="card">
+
+        <h3>Known Languages</h3>
+
+        <div class="tags">
+
+          <span>English</span>
+          <span>Telugu</span>
+          
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>© 2026 My Portfolio</p>
+
+  </footer>
 
 </body>
 </html>
